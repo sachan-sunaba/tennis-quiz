@@ -1,0 +1,17 @@
+{
+ "name": "戦術クイズ",
+ "short_name": "戦術クイズ",
+ "lang": "ja",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f5f5fb",
+ "theme_color": "#ffffff",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
